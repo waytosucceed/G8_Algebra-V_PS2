@@ -1,0 +1,337 @@
+{
+  "heading": "G8_Multiplying Two Expressions",
+  "topics": [
+    {
+      "heading": "Multiplying Two Expressions",
+      "questions": [
+
+{
+  "questionNo": 1,
+  "question": [
+    "Two students arranged a grid to find the product of (3a − 2)(a − 5).<br><br>Who arranged the grid correctly?"
+  ],
+  "options": [
+    { "text": "Zara only" },
+    { "text": "Liam only" }
+  ],
+  "answer": 0,
+  "image":"./assests/images/question/5.png"
+},
+
+
+{
+  "questionNo": 2,
+  "question": "Complete the grid made to find the product of (3m + 4) and (m + 5).",
+  "type": "area-model",
+  "area_model": {
+    "row_parts": ["3m", "+4"],
+    "col_parts": ["m", "+5"],
+    "cells": [
+      ["3m²", null],
+      [null, "20"]
+    ],
+    "power_cells": [],
+    "cell_answers": [
+      ["3m²", "15m"],
+      ["4m", "20"]
+    ]
+  },
+  "answer": ["15m", "4m"]
+},
+{
+  "questionNo": 3,
+  "question": "Complete the grid made to find the product of: (3k − 4)(k − 2)",
+  "type": "area-model",
+  "area_model": {
+    "row_parts": ["3k", "−4"],
+    "col_parts": ["k", "−2"],
+    "cells": [
+      [null, null],
+      [null, null]
+    ],
+    "power_cells": [[0, 0]],
+    "cell_answers": [
+      [["3k", "2"], "-6k"],
+      ["-4k", "8"]
+    ]
+  },
+  "answer": ["3k", "2", "-6k", "-4k", "8"]
+},
+{
+  "questionNo": 4,
+  "question": "Complete the grid and hence find the product: (4y + 3)(y + 2)",
+  "type": "area-model",
+  "area_model": {
+    "row_parts": ["4y", "+3"],
+    "col_parts": ["y", "+2"],
+    "cells": [
+      ["4y²", null],
+      [null, null]
+    ],
+    "power_cells": [],
+    "cell_answers": [
+      ["4y²", "8y"],
+      ["3y", "6"]
+    ],
+    "therefore": "(4y + 3)(y + 2)",
+    "equation_rows": [
+      {
+        "prefix": "= 4y²",
+        "parts": [
+          { "type": "dropdown", "options": ["+", "−"], "correct": "+" },
+          { "type": "input", "correct": "8y" },
+          { "type": "dropdown", "options": ["+", "−"], "correct": "+" },
+          { "type": "input", "correct": "3y" },
+          { "type": "dropdown", "options": ["+", "−"], "correct": "+" },
+          { "type": "input", "correct": "6" }
+        ]
+      },
+      {
+        "prefix": "= 4y²",
+        "parts": [
+          { "type": "dropdown", "options": ["+", "−"], "correct": "+" },
+          { "type": "input", "correct": "11y" },
+          { "type": "dropdown", "options": ["+", "−"], "correct": "+" },
+          { "type": "input", "correct": "6" }
+        ]
+      }
+    ]
+  },
+  "answer": ["8y", "3y", "6", "+", "8y", "+", "3y", "+", "6", "+", "11y", "+", "6"]
+},
+{
+  "questionNo": 5,
+  "question": "Complete the grid to find the product: (5a − 2)(a + 3)",
+  "type": "area-model",
+  "area_model": {
+    "row_parts": ["5a", "−2"],
+    "col_parts": ["a", "+3"],
+    "cells": [
+      ["5a²", null],
+      [null, null]
+    ],
+    "power_cells": [],
+    "cell_answers": [
+      ["5a²", "15a"],
+      ["-2a", "-6"]
+    ],
+    "therefore": "(5a − 2)(a + 3)",
+    "equation_rows": [
+      {
+        "prefix": "= 5a²",
+        "parts": [
+          { "type": "dropdown", "options": ["+", "−"], "correct": "+" },
+          { "type": "input", "correct": "15a" },
+          { "type": "dropdown", "options": ["+", "−"], "correct": "+" },
+          { "type": "input", "correct": "-2a" },
+          { "type": "dropdown", "options": ["+", "−"], "correct": "+" },
+          { "type": "input", "correct": "-6" }
+        ]
+      },
+      {
+        "prefix": "= 5a²",
+        "parts": [
+          { "type": "dropdown", "options": ["+", "−"], "correct": "+" },
+          { "type": "input", "correct": "13a" },
+          { "type": "dropdown", "options": ["+", "−"], "correct": "−" },
+          { "type": "input", "correct": "6" }
+        ]
+      }
+    ]
+  },
+  "answer": ["15a", "-2a", "-6", "+", "15a", "+", "-2a", "+", "-6", "+", "13a", "−", "6"]
+},
+{
+  "questionNo": 6,
+  "question": [
+    "Multiply the following two expressions.<br>",
+    "(3b + 4)(2b + 5)",
+    "<br><br>= ______(______ ___dropdown___ ______) ___dropdown___ ______(______ ___dropdown___ ______)",
+    "<br><br>= ______ ___super___ ___dropdown___ ______ ___dropdown___ ______ ___dropdown___ ______",
+    "<br><br>= ______ ___super___ ___dropdown___ ______ ___dropdown___ ______"
+  ],
+  "dropdown": [
+    ["+", "−"],
+    ["+", "−"],
+    ["+", "−"],
+    ["+", "−"],
+    ["+", "−"],
+    ["+", "−"],
+    ["+", "−"],
+    ["+", "−"]
+  ],
+  "input": [
+    "", "", "", "", "", "", "", "", "", "", "", "", "", "", "","","","","","","","",""
+  ],
+  "answer": [
+
+    "3b","2b","+","5",
+    "+",
+    "4",
+    "2b",
+    "+",
+    "5",
+    "6b",
+    "2",
+    "+",
+    "15b",
+    "+",
+    "8b",
+    "+",
+    "20",
+    "6b",
+    "2",
+    "+",
+    "23b",
+    "+",
+    "20"
+  ]
+},
+{
+  "questionNo": 7,
+  "question": [
+    "Simplify the following by finding the product.<br>",
+    "(4p + 2)(3p − 1)",
+    "<br><br>= ______ ( ______ ___dropdown___ ______ ) ___dropdown___ ______ ( ______ ___dropdown___ ______ )",
+    "<br><br>= ______ ___super___ ___dropdown___ ______ ___dropdown___ ______ ___dropdown___ ______",
+    "<br><br>= ______ ___super___ ___dropdown___ ______ ___dropdown___ ______"
+  ],
+  "dropdown": [
+    ["+", "−"],
+    ["+", "−"],
+    ["+", "−"],
+    ["+", "−"],
+    ["+", "−"],
+    ["+", "−"],
+    ["+", "−"],
+    ["+", "−"]
+  ],
+  "input": [
+    "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "",""
+  ],
+  "answer": [
+    "4p",
+    "3p",
+    "−",
+    "1",
+    "+",
+    "2",
+    "3p",
+    "−",
+    "1",
+    "12p",
+    "2",
+    "−",
+    "4p",
+    "+",
+    "6p",
+    "−",
+    "2",
+    "12p",
+    "2",
+    "+",
+    "2p",
+    "−",
+    "2"
+  ]
+},
+{
+  "questionNo": 8,
+  "question": [
+    "Find the product.<br>",
+    "(5n − 3)(n + 4)",
+    "<br><br>= ______ ( ______ ___dropdown___ ______ ) ___dropdown___ ______ ( ______ ___dropdown___ ______ )",
+    "<br><br>= ______ ___super___ ___dropdown___ ______ ___dropdown___ ______ ___dropdown___ ______",
+    "<br><br>= ______ ___super___ ___dropdown___ ______ ___dropdown___ ______"
+  ],
+  "dropdown": [
+    ["+", "−"],
+    ["+", "−"],
+    ["+", "−"],
+    ["+", "−"],
+    ["+", "−"],
+    ["+", "−"],
+    ["+", "−"],
+    ["+", "−"]
+  ],
+  "input": [
+    "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "","",""
+  ],
+  "answer": [
+    "5n",
+    "n",
+    "+",
+    "4",
+    "−",
+    "3",
+    "n",
+    "+",
+    "4",
+    "5n",
+    "2",
+    "+",
+    "20n",
+    "−",
+    "3n",
+    "−",
+    "12",
+    "5n",
+    "2",
+    "+",
+    "17n",
+    "−",
+    "12"
+  ]
+},
+{
+  "questionNo": 9,
+  "question": [
+    "Expand and simplify the expression.<br>",
+    "(2y − 4)(y − 3)",
+    "<br><br>= ______ ( ______ ___dropdown___ ______ ) ___dropdown___ ______ ( ______ ___dropdown___ ______ )",
+    "<br><br>= ______ ___super___ ___dropdown___ ______ ___dropdown___ ______ ___dropdown___ ______",
+    "<br><br>= ______ ___super___ ___dropdown___ ______ ___dropdown___ ______"
+  ],
+  "dropdown": [
+    ["+", "−"],
+    ["+", "−"],
+    ["+", "−"],
+    ["+", "−"],
+    ["+", "−"],
+    ["+", "−"],
+    ["+", "−"],
+    ["+", "−"]
+  ],
+  "input": [
+    "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "",""
+  ],
+  "answer": [
+    "2y",
+    "y",
+    "−",
+    "3",
+    "−",
+    "4",
+    "y",
+    "−",
+    "3",
+    "2y",
+    "2",
+    "−",
+    "6y",
+    "−",
+    "4y",
+    "+",
+    "12",
+    "2y",
+    "2",
+    "−",
+    "10y",
+    "+",
+    "12"
+  ]
+}
+      ]
+    }
+  ]
+}
